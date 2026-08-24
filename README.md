@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/icon.png" alt="DeltaRepack Icon" width="120">
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo_white.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/logo_black.png">
