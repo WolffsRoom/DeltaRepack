@@ -352,26 +352,9 @@ This repository must **not** contain:
 
 Users must provide their own files from a legitimate installation.
 
-## Current version
-
-```text
-DeltaRepack v1.6
-```
-
-Main v1.6 changes:
-
-- Room-aware TextureGroup validation
-- reduced false-positive VRAM regressions
-- conservative fallback when RAW usage cannot be resolved
-- large-cluster fast packing retained
-- TextureGroup-safe rebuild
-- RAW CROP
-- reload/verify
-- original preservation
-
 ## Related project
 
-DeltaRepack was created as part of the optimization work behind **DeltaruneVita**, focusing on adapting GameMaker texture residency to the memory constraints of the PlayStation Vita.
+DeltaRepack was created as part of the optimization work behind **[DeltaruneVita](https://github.com/WolffsRoom/DeltaruneVita)**, focusing on adapting GameMaker texture residency to the memory constraints of the PlayStation Vita.
 
 ## Disclaimer
 
