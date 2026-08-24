@@ -1,0 +1,5 @@
+﻿chapters/*
+!chapters/README.txt
+
+rebuild/*
+!rebuild/README.txt
