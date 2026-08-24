@@ -21,7 +21,7 @@
 
 **DeltaRepack** rebuilds the Texture Page layout inside GameMaker `data.win` files to reduce the amount of texture memory that must be resident at the same time.
 
-It was developed for **DeltaruneVita**, where large GameMaker atlases can be expensive on the PlayStation Vita even when a Room only uses a small portion of them.
+It was developed for **[DeltaruneVita](https://github.com/WolffsRoom/DeltaruneVita)**, where large GameMaker atlases can be expensive on the PlayStation Vita even when a Room only uses a small portion of them.
 
 ```text
 Before
@@ -40,6 +40,10 @@ Lower working-set VRAM
 ```
 
 > DeltaRepack does not include or distribute Deltarune game files. You must provide your own `data.win`.
+
+**Example:**
+<img width="1920" height="1080" alt="639219270-ef347447-f26f-4ee2-8ed4-80f6d05373c7 (1)" src="https://github.com/user-attachments/assets/2de0c37b-fc67-42f6-bc5c-bb772b040c0b" />
+
 
 ## Features
 
